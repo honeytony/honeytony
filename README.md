@@ -1,6 +1,11 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=FullStack+Developer;Csharp+Enjoyer)](https://git.io/typing-svg)
+
+
+
+
 # Привет, я Антон!
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=FullStack+Developer;Csharp+Enjoyer)](https://git.io/typing-svg)
+
 
 ## О себе
 5-летний опыт
