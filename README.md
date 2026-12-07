@@ -1,16 +1,27 @@
-## Hi there 👋
+# Привет, я Рустам!
+<img width="1508" height="2100" alt="potter" src="https://github.com/user-attachments/assets/a09f8e11-bd0e-4fc5-b733-804ea503fe80" />
+## О себе
+Senior Backend Developer с 5-летним опытом разработки высоконагруженных систем.
+Специализируюсь на Python и микросервисной архитектуре.
 
-<!--
-**honeytony/honeytony** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Текущие проекты
 
-Here are some ideas to get you started:
+– **Платформа аналитики данных** — разрабатываю масштабируемое решение для анализа больших данных с использованием Python и Apache Spark.
+– **API Gateway Service** — создаю централизованный шлюз для микросервисной архитектуры на FastAPI.
+– **Data Processing Library** — участвую в разработке open-source-библиотеки для эффективной обработки и валидации данных.
+– **Tech Blog** — веду технический блог о бэкенд-разработке и DevOps-практиках.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ? Технический стек
+- Python, FastAPI, Django
+- PostgreSQL, Redis
+- Docker, Kubernetes
+- CI/CD, GitHub Actions
+- Apache Spark
+- Микросервисная архитектура
+- Data Processing
+- DevOps
+
+## ? Контакты
+- Email: rustam@example.com
+- LinkedIn: linkedin.com/in/rustam_example
+- Telegram: @rustam_dev_example
