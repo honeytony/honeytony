@@ -1,5 +1,5 @@
 # Привет, я Рустам!
-<img width="1508" height="2100" alt="potter" src="https://github.com/user-attachments/assets/a09f8e11-bd0e-4fc5-b733-804ea503fe80" />
+<img width="150" alt="potter" src="https://github.com/user-attachments/assets/a09f8e11-bd0e-4fc5-b733-804ea503fe80" />
 ## О себе
 Senior Backend Developer с 5-летним опытом разработки высоконагруженных систем.
 Специализируюсь на Python и микросервисной архитектуре.
