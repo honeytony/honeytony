@@ -1,9 +1,11 @@
 # Привет, я Антон!
 
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=FullStack+Developer;Csharp+Enjoyer)](https://git.io/typing-svg)
+
 ## О себе
 5-летний опыт
 
-## ? Технический стек
+## Технический стек
 - TS (Next.js, Node), PHP 
 - PostgreSQL, Redis
 - Docker, Kubernetes
@@ -11,6 +13,6 @@
 - C#, Unity
 
 
-## ? Контакты
+## Контакты
 - Email: antonddmedia@gmail.com
 - Telegram: @tonyantony1
